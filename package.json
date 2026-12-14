@@ -1,0 +1,29 @@
+{
+  "name": "@erdemsarigh/plugin-data-source-external-postgres-open",
+  "displayName": "Data source: External PostgreSQL (Open)",
+  "description": "Connect external PostgreSQL databases as NocoBase data sources. Open-source alternative to the commercial external-postgres plugin.",
+  "version": "0.1.0",
+  "main": "./dist/server.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/erdemsarigh/nocobase-plugin-data-source-external-postgres-open.git"
+  },
+  "keywords": [
+    "NocoBase",
+    "Data sources",
+    "PostgreSQL"
+  ],
+  "scripts": {
+    "build": "nocobase-build @erdemsarigh/plugin-data-source-external-postgres-open"
+  },
+  "peerDependencies": {
+    "@nocobase/client": "2.x",
+    "@nocobase/database": "2.x",
+    "@nocobase/data-source-manager": "2.x",
+    "@nocobase/server": "2.x"
+  },
+  "dependencies": {
+    "pg": "^8.14.1"
+  }
+}
