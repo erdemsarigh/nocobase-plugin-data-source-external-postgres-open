@@ -16,6 +16,17 @@ Drop-in open alternative to the commercial `@nocobase/plugin-data-source-externa
 - **Schema safety** — the plugin never runs `sync` against the external database; the legacy schema stays owned by its original system
 - **RBAC included** — each data source carries its own ACL, managed from NocoBase's role editor
 
+## Quick install (prebuilt)
+
+No build required — download the release tarball and drop it into `storage/plugins/`:
+
+```bash
+cd your-nocobase-app
+curl -L -o pg-open.tar.gz https://github.com/erdemsarigh/nocobase-plugin-data-source-external-postgres-open/releases/download/v0.1.0/nocobase-plugin-data-source-external-postgres-open-v0.1.0.tar.gz
+tar -xzf pg-open.tar.gz -C storage/plugins/
+yarn pm enable @erdemsarigh/plugin-data-source-external-postgres-open
+```
+
 ## Requirements
 
 - NocoBase 2.x
